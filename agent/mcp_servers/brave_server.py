@@ -356,7 +356,8 @@ def compare_distributions(
 # SCIENTIFIC LITERATURE RAG
 # ============================================================
 
-RAG_SERVICE_URL = "http://10.64.194.121:8003"
+#RAG_SERVICE_URL = "http://10.64.194.121:8003"
+RAG_SERVICE_URL = os.environ["RAG_SERVICE_URL"]
 
 
 @mcp.tool()
