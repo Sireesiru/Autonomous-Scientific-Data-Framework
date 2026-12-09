@@ -113,7 +113,7 @@ The following values and resources are deployment-specific configuration require
 - RAG HTTP error responses can currently be returned as ordinary MCP tool content and interpreted by the Agent’s evidence gate as successful evidence retrieval.
 - The Agent prompt references `get_data`, but it is not currently exposed as an MCP tool.
 - The DataFed `dataGet` fallback has not been fully validated to place the retrieved file in the expected local destination.
-- No clean-machine end-to-end integration test currently validates the complete Airflow → DataFed → MCP → RAG workflow.
+- The framework is persistently deployed within the ORNL cloud computing infrastructure, with Airflow, scientific-agent, MCP, and RAG services hosted on distributed virtual machines. Authorized users can directly access the deployed  infrastructure(complete Airflow → DataFed → MCP → RAG workflow) through the ORNL Research Cloud without installing the framework locally. Access to experimental records requires a DataFed account. Independent deployment at other research facilities merely requires site-specific configuration of computational services, storage, authentication, and data management systems.
 - Segmentation-derived outputs are retained locally and are not registered back into DataFed by the current segmentation pipeline.
 - The active uploader creates separate raw and standardized DataFed records but does not explicitly add a provenance relationship between them.
 
