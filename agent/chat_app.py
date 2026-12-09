@@ -12,7 +12,7 @@ CHAT_HISTORY_FILE = Path("/home/cloud/metadata_agent/chat_history.json")
 # ============================================================
 # LLM
 # ============================================================
-client = OpenAI(base_url="http://10.64.194.121:11434/v1", api_key="ollama",)
+client = OpenAI(base_url="LLM_BASE_URL", api_key="ollama",)
 MODEL = "gemma4:12b"
 
 # ============================================================
