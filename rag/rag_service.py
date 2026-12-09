@@ -19,7 +19,7 @@ KB_DIR = Path(
 INDEX_PATH = KB_DIR / "scientific.index"
 METADATA_PATH = KB_DIR / "scientific.pkl"
 
-SFR_BASE_URL = "http://10.123.23.27:8001/v1"
+SFR_BASE_URL = os.environ["SFR_BASE_URL"]
 SFR_MODEL = "sfr-embedding-mistral"
 
 TOP_K = 3
